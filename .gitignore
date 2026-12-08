@@ -1,0 +1,13 @@
+# Local runtime data & databases
+kms-data/
+*.db
+*.log
+*.dmp
+
+# Build artifacts & binaries
+*.exe
+*.test
+*.out
+
+# Personal study notes & private interview guide
+Notlar/
